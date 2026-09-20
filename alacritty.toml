@@ -13,8 +13,9 @@ size = 20
 # padding.x = 8
 # padding.y = 8
 decorations = "None"
-opacity = 0.8
+opacity = 0.4
 blur = true
+startup_mode = "Fullscreen"
 
 [keyboard]
 bindings = [
