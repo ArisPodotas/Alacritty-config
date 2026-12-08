@@ -37,3 +37,7 @@ style = {
     shape = "Block",
     blinking = 'On'
 }
+
+[colors.selection]
+text = 'CellBackground'
+background = 'CellForeground'
